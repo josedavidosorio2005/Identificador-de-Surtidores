@@ -1,0 +1,29 @@
+# Catálogo de referencia de surtidores.
+# Añade aquí cada tipo que quieras identificar.
+# Usa el mismo identificador que las carpetas de imágenes en tu dataset.
+# Ejemplo:
+# - label: gilbarco_s176
+#   display_name: Gilbarco S-176
+#   description: "Surtidor doble con lector EMV integrado"
+#   examples:
+#     - https://mi-cdn/imagenes/gilbarco_s176_frontal.jpg
+#
+# - label: wayne_select
+#   display_name: Wayne Select
+#   description: "Modelo compacto de cuatro mangueras"
+#   examples:
+#     - https://mi-cdn/imagenes/wayne_select_lateral.jpg
+
+- label: cocacola
+  display_name: Dispensador Coca-Cola
+  description: |
+    The Coca-Cola Company es una multinacional de bebidas que produce refrescos carbonatados,
+    bebidas energéticas y opciones sin azúcar. Es conocida por su amplia red de distribución y
+    campañas de marketing icónicas.
+
+    Productos emblemáticos:
+      - Coca-Cola Original en lata de 355 ml.
+      - Coca-Cola Zero Sugar con fórmula sin calorías.
+      - Variantes saborizadas como Cherry Coke y Vanilla Coke.
+  examples:
+    - dataset/cocacola/cocacola_placeholder.png
